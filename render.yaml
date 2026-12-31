@@ -1,0 +1,11 @@
+# Cấu hình cho Render (Blueprint). Xem README.md.
+services:
+  - type: web
+    name: co-vua-3d
+    runtime: node
+    region: singapore
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    numInstances: 1 # phòng nằm trong bộ nhớ: KHÔNG tăng quá 1

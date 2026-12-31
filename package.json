@@ -1,0 +1,19 @@
+{
+  "name": "co-vua-3d-online",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/online.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "engines": {
+    "node": ">=20 <27"
+  },
+  "dependencies": {
+    "chess.js": "1.4.0",
+    "ws": "8.23.4"
+  }
+}
